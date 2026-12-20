@@ -4,50 +4,50 @@ A full-stack MVC web app for a pet accessories store, built with Node.js, Expres
 
 ## Preview
 
-<img src="docs/screenshots/Storefront.png" alt="Storefront" width="700" />
+<img src="pets-accessories-store/docs/screenshots/Storefront.png" alt="Storefront" width="700" />
 
 <details>
 <summary>More Screenshots</summary>
 
 ### 3D Customizer
 
-<img src="docs/screenshots/3D-customizer.png" alt="3D Customizer" width="650" />
+<img src="pets-accessories-store/docs/screenshots/3D-customizer.png" alt="3D Customizer" width="650" />
 
 ### Cart
 
-<img src="docs/screenshots/cart.png" alt="Cart" width="650" />
+<img src="pets-accessories-store/docs/screenshots/cart.png" alt="Cart" width="650" />
 
 ### My Orders
 
-<img src="docs/screenshots/My-Orders.png" alt="My Orders" width="650" />
+<img src="pets-accessories-store/docs/screenshots/My-Orders.png" alt="My Orders" width="650" />
 
 ### Customer Support
 
-<img src="docs/screenshots/Customer-Support.png" alt="Customer Support" width="650" />
+<img src="pets-accessories-store/docs/screenshots/Customer-Support.png" alt="Customer Support" width="650" />
 
 ### Admin Dashboard
 
-<img src="docs/screenshots/Admin-dashboard.png" alt="Admin Dashboard" width="650" />
+<img src="pets-accessories-store/docs/screenshots/Admin-dashboard.png" alt="Admin Dashboard" width="650" />
 
 ### Admin Order Status
 
-<img src="docs/screenshots/admin-order-status.png" alt="Admin Order Status" width="650" />
+<img src="pets-accessories-store/docs/screenshots/admin-order-status.png" alt="Admin Order Status" width="650" />
 
 ### Admin Sales Report
 
-<img src="docs/screenshots/admin-sales-report.png" alt="Admin Sales Report" width="650" />
+<img src="pets-accessories-store/docs/screenshots/admin-sales-report.png" alt="Admin Sales Report" width="650" />
 
 ### Admin Stock Report
 
-<img src="docs/screenshots/admin-stock-report.png" alt="Admin Stock Report" width="650" />
+<img src="pets-accessories-store/docs/screenshots/admin-stock-report.png" alt="Admin Stock Report" width="650" />
 
 ### Admin Support Requests
 
-<img src="docs/screenshots/admin-support-requests.png" alt="Admin Support Requests" width="650" />
+<img src="pets-accessories-store/docs/screenshots/admin-support-requests.png" alt="Admin Support Requests" width="650" />
 
 ### Admin Users
 
-<img src="docs/screenshots/admin-users.png" alt="Admin Users" width="650" />
+<img src="pets-accessories-store/docs/screenshots/admin-users.png" alt="Admin Users" width="650" />
 
 </details>
 
@@ -74,20 +74,24 @@ A full-stack MVC web app for a pet accessories store, built with Node.js, Expres
 
 ## Getting Started
 
-1. Install dependencies:
+1. From the repository root, enter the app folder:
+   ```bash
+   cd pets-accessories-store
+   ```
+2. Install dependencies:
    ```bash
    npm install
    ```
-2. Start the app:
+3. Start the app:
    ```bash
    npm start
    ```
-3. Open [http://localhost:3000](http://localhost:3000) in your browser.
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 On first startup, the app creates and seeds `database/store.sqlite` automatically.
 
-> **Important:** Run the app with `npm start` and open `http://localhost:3000`.  
-> Do not open `public/index.html` with Live Server — the frontend depends on the Express API and SQLite backend.
+> **Important:** Run `npm start` from `pets-accessories-store/` and open `http://localhost:3000`.  
+> Do not open `pets-accessories-store/public/index.html` with Live Server — the frontend depends on the Express API and SQLite backend.
 
 ## Demo Accounts
 
@@ -122,6 +126,6 @@ pets-accessories-store/
 
 ## Notes
 
-- The SQLite database is created locally at `database/store.sqlite`.
+- The SQLite database is created locally at `pets-accessories-store/database/store.sqlite`.
 - Payment processing is mocked/tokenized for demo purposes (no real card data is stored).
-- Custom design snapshots are saved locally under `uploads/designs/`.
+- Custom design snapshots are saved locally under `pets-accessories-store/uploads/designs/`.

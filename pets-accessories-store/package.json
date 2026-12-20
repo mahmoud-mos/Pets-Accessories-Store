@@ -1,0 +1,16 @@
+{
+  "name": "pets-accessories-store",
+  "version": "1.0.0",
+  "description": "Phase 3 MVC Web Implementation for Pet's Accessories Store (Node.js, Express, SQLite, Three.js)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node database/seed.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.19.2",
+    "express-session": "^1.18.0",
+    "sqlite3": "^5.1.7"
+  }
+}
